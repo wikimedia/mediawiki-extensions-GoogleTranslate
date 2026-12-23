@@ -1,8 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"googletranslate-translate": "ترجمہ کرو"
+	"googletranslate-desc": "گوگل ترجمہ ورت کے موجودہ صفحے دے ترجمے کیتے ہک بٹن شامل کرو",
+	"googletranslate-translate": "ترجمہ کرو",
+	"googletranslate-summary": "خودکار ترجمہ",
+	"googletranslate-htmlpurifier-error": "Extension:GoogleTranslate کوں ترجمے محفوظ طریقے نال محفوظ کرݨ کیتے Extension:HTMLPurifier دی لوڑ ہے۔",
+	"apihelp-googletranslatesave-summary": "Google Translate نال کیتے ترجمے سانبھو",
+	"apihelp-googletranslatesave-param-page": "ترجمہ تھئے صفحے دا ناں",
+	"apihelp-googletranslatesave-param-language": "ترجمے دی زبان",
+	"apihelp-googletranslatesave-param-title": "ترجمے دا عنوان",
+	"apihelp-googletranslatesave-param-text": "ترجمے دا متن"
 }
